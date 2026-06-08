@@ -1,0 +1,8 @@
+package in.sk.main.services;
+
+import in.sk.main.entities.User;
+
+public interface UserService {
+
+	public User addUserDetails(User user);
+}

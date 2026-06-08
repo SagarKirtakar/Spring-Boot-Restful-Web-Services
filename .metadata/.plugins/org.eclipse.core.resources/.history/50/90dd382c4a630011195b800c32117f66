@@ -1,0 +1,19 @@
+package in.sk.main.services;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import in.sk.main.entities.User;
+import in.sk.main.repositories.UserRepository;
+
+public class UserServiceImpl implements UserService{
+
+	@Autowired
+	private UserRepository userRepository;
+	
+	@Override
+	public User addUserDetails(User user) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

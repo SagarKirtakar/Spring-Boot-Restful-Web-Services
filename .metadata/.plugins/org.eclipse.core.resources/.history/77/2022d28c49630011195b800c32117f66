@@ -1,0 +1,6 @@
+package in.sk.main.repositories;
+
+
+public class UserRepository {
+
+}

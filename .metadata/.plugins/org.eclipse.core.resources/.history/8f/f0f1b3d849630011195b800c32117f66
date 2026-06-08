@@ -1,0 +1,6 @@
+package in.sk.main.services;
+
+
+public interface UserService {
+
+}

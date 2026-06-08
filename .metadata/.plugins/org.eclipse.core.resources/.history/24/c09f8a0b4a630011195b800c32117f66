@@ -1,0 +1,13 @@
+package in.sk.main.services;
+
+import in.sk.main.entities.User;
+
+public class UserServiceImpl implements UserService{
+
+	@Override
+	public User addUserDetails(User user) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

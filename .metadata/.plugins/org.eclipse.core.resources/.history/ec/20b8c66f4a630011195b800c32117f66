@@ -1,0 +1,17 @@
+package in.sk.main.controllers;
+
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
+
+import in.sk.main.entities.User;
+
+@RestController
+public class MyController {
+
+	@PostMapping("/user")
+	public User addUserDetails(@RequestBody User user) {
+		return user;
+	}
+	
+}
